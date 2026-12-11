@@ -38,7 +38,7 @@
         <div class="contact-grid">
             <!-- LEFT: MAP -->
             <div class="map">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d779.2542700126179!2d31.13774409804941!3d-26.32441227646799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2s!4v1795514844698!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d779.2542700126179!2d31.13774409804941!3d-26.32441227646799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2s!4v1795514844698!5m2!1sen!2s" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
 
             <!-- RIGHT: FORM -->
@@ -56,9 +56,9 @@
                 <div class="form-row">
                     <label>Message Purpose</label>
                     <div class="radios">
-                        <label><input type="radio" name="purpose" value="general" checked> General Inquiry</label>
-                        <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
-                        <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                        <label><input type="radio" id="general" name="purpose" value="general" checked> General Inquiry</label>
+                        <label><input type="radio" id="reservations" name="purpose" value="reservation"> Reservation Question</label>
+                        <label><input type="radio" id="suggestion" name="purpose" value="suggestion"> Website Suggestion</label>
                     </div>
                 </div>
 
@@ -68,7 +68,7 @@
                 </div>
 
                 <div class="form-row checkbox-row">
-                    <label><input type="checkbox" name="subscribe" checked> Please Subscribe me to the monthly newsletter</label>
+                    <label><input type="checkbox" id="box" name="subscribe" checked> Please Subscribe me to the monthly newsletter</label>
                 </div>
 
                 <button type="submit">Get in Touch!</button>
